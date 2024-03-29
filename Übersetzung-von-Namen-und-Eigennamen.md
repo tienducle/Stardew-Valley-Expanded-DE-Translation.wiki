@@ -7,3 +7,4 @@
 | Emerald Farm          | Smaragd Hof             |             |        |
 | Sprite Spring         |                         |             |        |
 | Fairhaven Farm        |                         |             |        |
+| Jenkins' Residence    | Wohnsitz der Jenkins    |             |        |
