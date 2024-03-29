@@ -8,3 +8,4 @@
 | Sprite Spring         |                         |             |        |
 | Fairhaven Farm        |                         |             |        |
 | Jenkins' Residence    | Wohnsitz der Jenkins    |             |        |
+| Joja Mart             | Joja-Markt              |             |        |
