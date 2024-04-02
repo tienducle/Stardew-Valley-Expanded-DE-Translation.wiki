@@ -5,7 +5,7 @@
 | Grandpas Shed Outside | Opas Schuppen im Freien |                                            |        |
 | Forest West           | West-Wald               |                                            |        |
 | Emerald Farm          | Smaragd Hof             |                                            |        |
-| Sprite Spring         |                         |                                            |        |
+| Sprite Spring         | Feen-Quelle             | Oder Elfen-Quelle                          |        |
 | Fairhaven Farm        | Fairhaven-Farm          | Fairhaven würde ich als Eigenname bewerten |        |
 | Jenkins' Residence    | Wohnsitz der Jenkins    |                                            |        |
 | Joja Mart             | Joja-Markt              |                                            |        |
