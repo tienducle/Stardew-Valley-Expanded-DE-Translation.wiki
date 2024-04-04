@@ -1,7 +1,7 @@
 | Englisch              | Deutsch                 | Bemerkungen                                | Status |
 |-----------------------|-------------------------|--------------------------------------------|--------|
 | Blue Moon Vineyard    | Blaumond-Weingut        |                                            |        |
-| Shearwater Bridge     | Sturmtaucher-Brücke     |                                            |        |
+| Shearwater Bridge     | Sturmtaucher-Brücke     |                                            | [Done](https://github.com/tienducle/Stardew-Valley-Expanded-DE-Translation/commit/5b8f55f869241cbf0bc4f55ea43e6b515be75a96)   |
 | Grandpas Shed Outside | Opas Schuppen im Freien |                                            |        |
 | Forest West           | West-Wald               |                                            |        |
 | Emerald Farm          | Smaragd Hof             |                                            |        |
