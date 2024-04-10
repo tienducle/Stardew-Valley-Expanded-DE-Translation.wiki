@@ -11,3 +11,4 @@
 | Joja Mart             | Joja-Markt                    |                                            |        |
 | NPC "Apples"          |                               | "Äpfelchen" oder besser so lassen?         |        |
 | NPC "Peaches"         |                               |                                            |        |
+| The Thief of Justice  | Die Diebin des Rechts         | Filmtitel                                  |        |
